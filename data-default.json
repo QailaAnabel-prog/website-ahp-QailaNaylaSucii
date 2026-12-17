@@ -1,0 +1,142 @@
+{
+  "mode": "dokumen",
+  "kriteria": [
+    {
+      "kode": "C1",
+      "nama": "Harga Tiket"
+    },
+    {
+      "kode": "C2",
+      "nama": "Jarak dari Pusat Kota"
+    },
+    {
+      "kode": "C3",
+      "nama": "Fasilitas"
+    },
+    {
+      "kode": "C4",
+      "nama": "Rating Pengunjung"
+    },
+    {
+      "kode": "C5",
+      "nama": "Kebersihan dan Keamanan"
+    },
+    {
+      "kode": "C6",
+      "nama": "Jam Operasional"
+    }
+  ],
+  "alternatif": [
+    {
+      "kode": "MAN",
+      "nama": "Masjid Agung An-Nur"
+    },
+    {
+      "kode": "MRA",
+      "nama": "Masjid Raya Ar-Rahman"
+    },
+    {
+      "kode": "RTHI",
+      "nama": "RTH Tunjuk Ajar dan Integritas"
+    },
+    {
+      "kode": "MRP",
+      "nama": "Masjid Raya Pekanbaru"
+    },
+    {
+      "kode": "HKP",
+      "nama": "Hutan Kota Pekanbaru"
+    }
+  ],
+  "matriks": {
+    "KRITERIA": [
+      "3",
+      "3",
+      "3",
+      "3",
+      "5",
+      "1",
+      "1",
+      "3",
+      "3",
+      "1",
+      "3",
+      "7",
+      "5",
+      "9",
+      "3"
+    ],
+    "C1": [
+      "1",
+      "3",
+      "3",
+      "5",
+      "1",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1"
+    ],
+    "C2": [
+      "1/7",
+      "1/5",
+      "1/3",
+      "1",
+      "5",
+      "5",
+      "7",
+      "3",
+      "5",
+      "3"
+    ],
+    "C3": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "3",
+      "5",
+      "7",
+      "3",
+      "5",
+      "3"
+    ],
+    "C4": [
+      "3",
+      "5",
+      "7",
+      "5",
+      "3",
+      "5",
+      "3",
+      "3",
+      "1",
+      "1/3"
+    ],
+    "C5": [
+      "3",
+      "5",
+      "5",
+      "7",
+      "3",
+      "5",
+      "5",
+      "3",
+      "3",
+      "1"
+    ],
+    "C6": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "3",
+      "5",
+      "7",
+      "3",
+      "5",
+      "3"
+    ]
+  }
+}
